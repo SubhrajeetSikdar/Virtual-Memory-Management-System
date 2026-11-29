@@ -2,6 +2,7 @@
 
 A multi-threaded, demand-paging virtual memory simulator written in pure **Python 3** with zero external dependencies. An OS-scheduler thread dispatches processes to an MMU thread that translates virtual addresses through an LRU TLB and per-process page tables, raises simulated `SIGUSR1` page faults, blocks faulting processes on simulated disk I/O, and evicts pages using pluggable replacement policies.
 
+
 ---
 
 ## Table of Contents
