@@ -5,7 +5,6 @@ import csv
 import json
 import random
 import sys
-
 from vmm import Config, POLICIES, Simulator, VMMError, load_requests
 from vmm.scheduler import SCHEDULER_POLICIES
 from vmm.utils import inttohex, parse_size
